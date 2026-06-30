@@ -1,0 +1,14 @@
+C:\CSharp\planilha3ativi3\bin\Debug\net10.0\planilha3ativi3.exe
+C:\CSharp\planilha3ativi3\bin\Debug\net10.0\planilha3ativi3.deps.json
+C:\CSharp\planilha3ativi3\bin\Debug\net10.0\planilha3ativi3.runtimeconfig.json
+C:\CSharp\planilha3ativi3\bin\Debug\net10.0\planilha3ativi3.dll
+C:\CSharp\planilha3ativi3\bin\Debug\net10.0\planilha3ativi3.pdb
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\planilha3ativi3.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\planilha3ativi3.AssemblyInfoInputs.cache
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\planilha3ativi3.AssemblyInfo.cs
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\planilha3ativi3.csproj.CoreCompileInputs.cache
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\planilha3ativi3.dll
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\refint\planilha3ativi3.dll
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\planilha3ativi3.pdb
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\planilha3ativi3.genruntimeconfig.cache
+C:\CSharp\planilha3ativi3\obj\Debug\net10.0\ref\planilha3ativi3.dll

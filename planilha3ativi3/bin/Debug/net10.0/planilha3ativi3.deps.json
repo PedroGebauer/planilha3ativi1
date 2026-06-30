@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "planilha3ativi3/1.0.0": {
+        "runtime": {
+          "planilha3ativi3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "planilha3ativi3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
